@@ -5,3 +5,4 @@
 - [Project guidelines](https://github.com/oemilk/ilovepooq/wiki/1.-Project-guidelines)
 - [Code guidelines](https://github.com/oemilk/ilovepooq/wiki/2.-Code-guidelines)
 - [Check Code qualities](https://github.com/oemilk/ilovepooq/wiki/3.-Check-Code-qualities)
+- [Git flow](https://github.com/oemilk/ilovepooq/wiki/4.-Git-flow)
